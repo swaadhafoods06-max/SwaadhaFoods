@@ -162,7 +162,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
               <span>Search</span>
 
             </button>
-            <Link className="sw-icon-btn sw-wish-btn" href="/wishlist" aria-label={`Wishlist, ${wishlist.length} items`}>
+            <Link className="sw-icon-btn sw-wish-btn" href="/wishlist" prefetch={false} aria-label={`Wishlist, ${wishlist.length} items`}>
               <Heart size={19} strokeWidth={1.7} />
               {wishlist.length > 0 && <b key={wishlist.length}>{wishlist.length}</b>}
             </Link>
@@ -258,7 +258,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
                 <span>Sign in</span>
               </button>
             )}
-            <Link href="/wishlist" onClick={() => setOpen(false)}>
+            <Link href="/wishlist" prefetch={false} onClick={() => setOpen(false)}>
               <Heart size={18} />
               <span>Wishlist</span>
               {wishlist.length > 0 && <b>{wishlist.length}</b>}

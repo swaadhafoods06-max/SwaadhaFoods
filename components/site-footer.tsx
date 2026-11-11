@@ -42,7 +42,7 @@ export function SiteFooter() {
           <Link href="/products?category=Snacks">Tea-time snacks</Link>
           <Link href="/products?category=Pantry">Spices & pantry</Link>
           <Link href="/products?category=Pickles">Pickles</Link>
-          <Link href="/wishlist">Your wishlist</Link>
+          <Link href="/wishlist" prefetch={false}>Your wishlist</Link>
         </div>
         <div className="sw-footer-col sw-footer-contact" data-reveal="up">
           <h3>Talk to us</h3>
@@ -66,7 +66,7 @@ export function SiteFooter() {
 
       <div className="sw-footer-legal">
         <span>© {new Date().getFullYear()} Swaadha. All rights reserved.</span>
-        <div className="sw-footer-policy-links"><Link href="/terms-and-conditions">Terms &amp; Conditions</Link><Link href="/privacy-policy">Privacy Policy</Link></div>
+        <div className="sw-footer-policy-links"><Link href="/terms-and-conditions" prefetch={false}>Terms &amp; Conditions</Link><Link href="/privacy-policy" prefetch={false}>Privacy Policy</Link></div>
         <span className="sw-footer-credit">
           Designed &amp; developed by{' '}
           <a href="https://rakvih.in" target="_blank" rel="noopener">
