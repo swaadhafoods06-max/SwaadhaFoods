@@ -1,9 +1,11 @@
 'use client';
+import { SupportEmail } from '@/components/support-email';
 import {PickupText} from '@/components/pickup-date';
 import { useState } from 'react';
-import { ArrowUpRight, Clock, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { ArrowUpRight, Clock, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { PageHero } from '@/components/page-hero';
 import { whatsapp } from '@/lib/products';
+import { fssaiLabel } from '@/lib/fssai';
 
 export default function Contact() {
   const [name, setName] = useState('');
@@ -24,8 +26,22 @@ export default function Contact() {
             <span>
               <MapPin size={20} />
             </span>
-            <small>From our kitchen</small>
-            <b>Bangalore, India</b>
+            <small>Business address</small>
+            <b>Swaadha Foods</b>
+            <address style={{ gridColumn: 2, marginBlock: 8, fontStyle: 'normal', fontSize: 15, lineHeight: 1.55, overflowWrap: 'anywhere' }}>
+              Sy. No. 65/6, Manchappanahalli Village,<br />
+              Nandagudi Hobli, Hoskote Taluk,<br />
+              Manchappanahalli, Hosakote,<br />
+              Bangalore Rural, Karnataka – 562122, India
+            </address>
+            <div style={{ gridColumn: 2, fontSize: 14 }}>{fssaiLabel}</div>
+          </div>
+          <div className="sw-contact-card" data-reveal="up">
+            <span>
+              <Mail size={20} />
+            </span>
+            <small>Email us</small>
+            <SupportEmail />
           </div>
           <div className="sw-contact-card" data-reveal="up">
             <span>

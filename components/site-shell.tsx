@@ -200,7 +200,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
             </button>
           </div>
         </div>
-        <div className="sw-header-ticker"><Marquee items={['Honest ingredients','Lovingly homemade','Fresh small batches','No preservatives','Family recipes','Made in Bangalore','Delivered across India']}/></div>
+        <div className="sw-header-ticker"><Marquee items={['Honest ingredients','Lovingly homemade','Fresh small batches','No preservatives','Family recipes','Made in Bangalore','Delivery within Bangalore only']}/></div>
       </header>
 
       <div className={`sw-menu-backdrop ${open ? 'is-open' : ''}`} onClick={() => setOpen(false)} aria-hidden="true" />

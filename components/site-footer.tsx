@@ -1,4 +1,6 @@
 'use client';
+import { SupportEmail } from '@/components/support-email';
+import { fssaiLabel } from '@/lib/fssai';
 import {PickupText} from '@/components/pickup-date';
 import Link from 'next/link';
 import { ArrowUpRight, CalendarDays, Leaf, MessageCircle, Phone, Truck } from 'lucide-react';
@@ -27,6 +29,7 @@ export function SiteFooter() {
             <img src="/logo-transparent.png" alt="Swaadha — Taste That Feels Like Home" />
           </Link>
           <p>Authentic flavors. Honest ingredients. Familiar recipes, lovingly made in our family kitchen in Bangalore.</p>
+          <p>{fssaiLabel}</p>
         </div>
         <div className="sw-footer-col" data-reveal="up">
           <h3>Visit</h3>
@@ -49,6 +52,14 @@ export function SiteFooter() {
           <a id="kitchen-contact" href="tel:+918296295658" className="sw-footer-phone">
             <Phone size={16} /> +91 82962 95658
           </a>
+          <SupportEmail />
+          <address style={{ marginTop: 10, fontStyle: 'normal', fontSize: 14, lineHeight: 1.6, color: 'var(--on-dark-soft)', overflowWrap: 'anywhere' }}>
+            <strong style={{ color: 'var(--white)' }}>Swaadha Foods</strong><br />
+            Sy. No. 65/6, Manchappanahalli Village,<br />
+            Nandagudi Hobli, Hoskote Taluk,<br />
+            Manchappanahalli, Hosakote,<br />
+            Bangalore Rural, Karnataka – 562122, India
+          </address>
         </div>
       </div>
 
@@ -60,7 +71,7 @@ export function SiteFooter() {
           <CalendarDays size={16} /> <PickupText text="Prebook now for Diwali · Pickup 7 November · Bangalore only"/>
         </span>
         <span>
-          <Truck size={16} /> Bangalore & across India
+          <Truck size={16} /> Delivery within Bangalore only
         </span>
       </div>
 
